@@ -1,0 +1,89 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f3f4f6;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    height: 100vh;
+    margin: 0;
+    padding-top: 60px;
+}
+
+main {
+    width: 100%;
+    max-width: 420px;
+    margin-top: 20px; 
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 22px;
+    margin-top: 0px;
+    color: #1f2937;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+label {
+    margin-bottom: 6px;
+    font-weight: 500;
+    font-size: 14px;
+    color: #374151;
+}
+
+input[type="checkbox"] {
+    margin-right: 6px;
+}
+
+button {
+    width: 100%;
+    padding: 11px;
+    background: #374151;
+    color: #f9fafb;
+    border: none;
+    border-radius: 6px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.error {
+    font-size: 0.8em;
+    color: #b91c1c;
+    min-height: 14px;
+    margin-top: 3px;
+}
+
+.campo {
+    margin-bottom: 18px;
+    display: flex;
+    flex-direction: column;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"] {
+    padding: 9px;
+    border: 1px solid #9ca3af; 
+    border-radius: 6px;
+    font-size: 14px;
+    font-family: inherit;
+    color: #111827;
+    background: #f9fafb;
+}
+
+textarea {
+    padding: 12px;
+    border: 1px solid #9ca3af; 
+    border-radius: 6px;
+    font-size: 14px;
+    font-family: inherit;
+    color: #111827;
+    background: #f9fafb;
+    min-height: 120px;
+    resize: vertical; 
+}
+.mensaje {
+    padding: 16px;
+    max-width: 600px;
+    margin-bottom: 40px;
+}
